@@ -1,0 +1,4 @@
+pandas 
+number
+matplotlib 
+openpyxl 
